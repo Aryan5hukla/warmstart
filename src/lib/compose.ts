@@ -204,7 +204,7 @@ function subjectFor(primary: Reason | undefined, m: Match, profile: Profile): st
     case "company":
       return `Fellow ${primary.text.replace(/^Both worked at /, "")} alum → ${s.name}`;
     case "product":
-      return `Built with ${s.name}, would love to build at it`;
+      return `Built with ${s.name}, keen to join the team`;
     case "project":
       return `Built something close to ${s.name}'s work`;
     default:

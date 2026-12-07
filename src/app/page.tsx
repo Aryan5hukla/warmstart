@@ -52,7 +52,7 @@ export default function Home() {
               <span className="rounded-full bg-moss-soft px-2 py-0.5 font-medium text-moss">0 unverified claims</span>
             </div>
             <div className="rounded-xl border border-line bg-paper/70 p-4 text-[14px] leading-relaxed">
-              <div className="mb-3 border-b border-line pb-2 text-[13px]"><span className="text-muted">Subject:</span> Built with Sarvam AI, would love to build at it</div>
+              <div className="mb-3 border-b border-line pb-2 text-[13px]"><span className="text-muted">Subject:</span> Built with Sarvam AI, keen to join the team</div>
               <p>Hi Vivek,</p>
               <p className="mt-2">
                 I&apos;m Aryan, a student who builds full-stack and AI products.{" "}
