@@ -7,16 +7,16 @@ describe("name patterns", () => {
     expect(splitName("Pawan Kumar Chandana")).toMatchObject({ first: "pawan", last: "chandana" });
   });
   it("builds addresses from patterns", () => {
-    expect(applyPattern("{first}", "Vivek Raghavan", "sarvam.ai")).toBe("vivek@sarvam.ai");
-    expect(applyPattern("{f}{last}", "Vivek Raghavan", "sarvam.ai")).toBe("vraghavan@sarvam.ai");
+    expect(applyPattern("{first}", "Asha Verma", "example.in")).toBe("asha@example.in");
+    expect(applyPattern("{f}{last}", "Asha Verma", "example.in")).toBe("averma@example.in");
     expect(applyPattern("{first}.{last}", "Nishchay AG", "myjar.app")).toBeNull();
   });
   it("dedupes candidates and orders by prior", () => {
-    const c = candidates("Ankit Sobti", "postman.com");
-    expect(c[0].email).toBe("ankit@postman.com");
+    const c = candidates("Rohan Iyer", "example.in");
+    expect(c[0].email).toBe("rohan@example.in");
     expect(new Set(c.map((x) => x.email)).size).toBe(c.length);
   });
   it("infers the pattern from a known address", () => {
-    expect(inferPattern("a.sobti@postman.com", "Ankit Sobti")).toBe("{f}.{last}");
+    expect(inferPattern("r.iyer@example.in", "Rohan Iyer")).toBe("{f}.{last}");
   });
 });

@@ -6,6 +6,8 @@ Upload your CV. Warmstart pulls out the facts about you, ranks 100+ founders at 
 
 Built for the Proofr founding full-stack internship assignment. Mapped (mpped.com) was the workflow reference only.
 
+Methodology: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
+
 ## The flow
 
 | Step | What happens |
