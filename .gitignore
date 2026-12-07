@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+private/
+.env*.local
+.env
+private-batch.log
+!.env.example
+.claude/

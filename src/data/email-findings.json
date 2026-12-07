@@ -1,0 +1,5228 @@
+{
+  "generatedAt": "2026-12-07T07:08:52.513Z",
+  "results": [
+    {
+      "personId": "sarvam--vivek-raghavan",
+      "domain": "sarvam.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T06:59:05.502Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "sarvam--pratyush-kumar",
+      "domain": "sarvam.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.9,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases)."
+      ],
+      "checkedAt": "2026-12-07T06:59:11.060Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "postman--abhinav-asthana",
+      "domain": "postman.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (abhina…@postman.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T06:59:15.678Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "postman--ankit-sobti",
+      "domain": "postman.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (ankitn…@postman.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T06:59:22.224Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "postman--abhijit-kane",
+      "domain": "postman.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (abhiji…@postman.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T06:59:27.350Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "razorpay--harshil-mathur",
+      "domain": "razorpay.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 4 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T06:59:31.536Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "razorpay--shashank-kumar",
+      "domain": "razorpay.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T06:59:36.786Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "hasura--tanmai-gopal",
+      "domain": "hasura.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (tanmai…@hasura.io), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T06:59:41.568Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "hasura--rajoshi-ghosh",
+      "domain": "hasura.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (rajosh…@hasura.io), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T06:59:47.612Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "browserstack--ritesh-arora",
+      "domain": "browserstack.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (ritesh…@browserstack.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T06:59:51.923Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "browserstack--nakul-aggarwal",
+      "domain": "browserstack.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (nakul6…@browserstack.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:00:00.522Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "lambdatest--asad-khan",
+      "domain": "lambdatest.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:07.160Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "lambdatest--jay-singh",
+      "domain": "lambdatest.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:13.232Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "lambdatest--mayank-bhola",
+      "domain": "lambdatest.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}{l} (aliases).",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:17.608Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "groww--lalit-keshre",
+      "domain": "groww.in",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:22.176Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "groww--harsh-jain",
+      "domain": "groww.in",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 4 other patterns rejected.",
+        "Also accepted: {first}.{last}, {first}{l} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:26.817Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "groww--ishan-bansal",
+      "domain": "groww.in",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:31.159Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "groww--neeraj-singh",
+      "domain": "groww.in",
+      "pattern": "{first}.{last}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first}.{last} (code 250); 6 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:00:35.764Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "meesho--vidit-aatrey",
+      "domain": "meesho.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:42.002Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "meesho--sanjeev-barnwal",
+      "domain": "meesho.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:46.869Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "zepto--aadit-palicha",
+      "domain": "zeptonow.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:00:51.619Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "zepto--kaivalya-vohra",
+      "domain": "zeptonow.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {f}{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:00.105Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "cred--kunal-shah",
+      "domain": "cred.club",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:05.220Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "scaler--abhimanyu-saxena",
+      "domain": "scaler.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:09.764Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "scaler--anshuman-singh",
+      "domain": "scaler.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:17.454Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "smallcase--vasanth-kamath",
+      "domain": "smallcase.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:21.704Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "smallcase--anugrah-shrivastava",
+      "domain": "smallcase.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:26.232Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "smallcase--rohan-gupta",
+      "domain": "smallcase.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:30.319Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "rapido--aravind-sanka",
+      "domain": "rapido.bike",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:34.886Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "rapido--pavan-guntupalli",
+      "domain": "rapido.bike",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:39.865Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "rapido--rishikesh-sr",
+      "domain": "rapido.bike",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 0 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:43.906Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "skyroot--pawan-kumar-chandana",
+      "domain": "skyroot.in",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "FortiMail",
+      "catchAll": false,
+      "evidence": [
+        "MX: skyroot-in-1.fortimailcloud.com (skyroot-in-1.fortimailcloud.com)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 2 other patterns rejected.",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:01:46.557Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 421,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": null,
+          "verdict": "unknown"
+        }
+      ]
+    },
+    {
+      "personId": "skyroot--naga-bharath-daka",
+      "domain": "skyroot.in",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.42,
+      "mxProvider": "FortiMail",
+      "catchAll": null,
+      "evidence": [
+        "MX: skyroot-in-1.fortimailcloud.com (skyroot-in-1.fortimailcloud.com)",
+        "Server gave inconclusive answers (greylisting / temporary codes)."
+      ],
+      "checkedAt": "2026-12-07T07:01:51.697Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": null,
+          "verdict": "unknown"
+        }
+      ]
+    },
+    {
+      "personId": "pixxel--awais-ahmed",
+      "domain": "pixxel.space",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (awaisc…@pixxel.space), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:01:53.390Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "pixxel--kshitij-khandelwal",
+      "domain": "pixxel.space",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (kshiti…@pixxel.space), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:01:59.832Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "pw--alakh-pandey",
+      "domain": "pw.live",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (alakhf…@pw.live), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:02:05.856Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "pw--prateek-maheshwari",
+      "domain": "pw.live",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (pratee…@pw.live), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:02:11.610Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "zoho--sridhar-vembu",
+      "domain": "zoho.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.72,
+      "mxProvider": "Zoho Mail",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtpin.zoho.com (Zoho Mail)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "Unknown mailboxes get \"does not exist\" (5.1.1), but {first}, {first}.{last}, {f}{last}, {first}{l}, {f}.{last} got a policy rejection instead, which means the mailbox exists and is protected. Picked {first} by pattern prior."
+      ],
+      "checkedAt": "2026-12-07T07:02:16.056Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "frappe--rushabh-mehta",
+      "domain": "frappe.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.42,
+      "mxProvider": "Self-hosted (Frappe Mail)",
+      "catchAll": null,
+      "evidence": [
+        "MX: mail.bom.frappemail.com (mail.bom.frappemail.com)",
+        "SMTP server did not answer (port 25 blocked or rate-limited). Falling back to pattern evidence."
+      ],
+      "checkedAt": "2026-12-07T07:02:23.770Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": null,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": null,
+          "verdict": "unknown"
+        }
+      ]
+    },
+    {
+      "personId": "zerodha--nithin-kamath",
+      "domain": "zerodha.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:02:27.742Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "zerodha--nikhil-kamath",
+      "domain": "zerodha.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:02:31.846Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "zerodha--kailash-nadh",
+      "domain": "zerodha.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:02:36.261Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "atlan--prukalpa-sankar",
+      "domain": "atlan.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (prukal…@atlan.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:02:42.854Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "atlan--varun-banka",
+      "domain": "atlan.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (varunk…@atlan.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:02:47.811Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "emergent--mukund-jha",
+      "domain": "emergent.sh",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:02:51.903Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "emergent--madhav-jha",
+      "domain": "emergent.sh",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:02:56.685Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "composio--soham-ganatra",
+      "domain": "composio.dev",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (sohamc…@composio.dev), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:03.255Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "composio--karan-vaidya",
+      "domain": "composio.dev",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (karan3…@composio.dev), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:07.994Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "leena--adit-jain",
+      "domain": "leena.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 2 other patterns rejected.",
+        "Also accepted: {first}.{last}, {first}{last} (aliases).",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:03:14.198Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "leena--anand-prakash",
+      "domain": "leena.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:03:20.640Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "leena--mayank-goyal",
+      "domain": "leena.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:03:26.075Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "giga--varun-vummadi",
+      "domain": "gigaml.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (varunr…@gigaml.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:31.776Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "giga--esha-manideep-dinne",
+      "domain": "gigaml.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (eshaqu…@gigaml.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:37.460Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "ather--tarun-mehta",
+      "domain": "atherenergy.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (taruno…@atherenergy.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:41.565Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "ather--swapnil-jain",
+      "domain": "atherenergy.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (swapni…@atherenergy.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:46.248Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "ultrahuman--mohit-kumar",
+      "domain": "ultrahuman.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (mohith…@ultrahuman.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:53.858Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "ultrahuman--vatsal-singhal",
+      "domain": "ultrahuman.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (vatsal…@ultrahuman.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:03:59.144Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "udaan--amod-malviya",
+      "domain": "udaan.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: udaan-com.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To req…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:04:04.426Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "udaan--sujeet-kumar",
+      "domain": "udaan.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: udaan-com.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To req…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:04:07.474Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "udaan--vaibhav-gupta",
+      "domain": "udaan.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: udaan-com.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To req…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:04:09.343Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "spinny--niraj-singh",
+      "domain": "spinny.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (niraj1…@spinny.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:11.010Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "darwinbox--chaitanya-peddi",
+      "domain": "darwinbox.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: darwinbox-com.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To req…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:04:17.018Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "darwinbox--jayant-paleti",
+      "domain": "darwinbox.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: darwinbox-com.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To req…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:04:19.841Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "darwinbox--rohit-chennamaneni",
+      "domain": "darwinbox.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: darwinbox-com.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To req…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:04:21.692Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "appsmith--abhishek-nayak",
+      "domain": "appsmith.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (abhish…@appsmith.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:24.091Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "appsmith--arpit-mohan",
+      "domain": "appsmith.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (arpite…@appsmith.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:30.282Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "appsmith--nikhil-nandagopal",
+      "domain": "appsmith.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (nikhil…@appsmith.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:35.238Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "tooljet--navaneeth-padanna-kalathil",
+      "domain": "tooljet.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (navane…@tooljet.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:39.508Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "plane--vamsi-kurama",
+      "domain": "plane.so",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (vamsit…@plane.so), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:44.823Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "plane--vihar-kurama",
+      "domain": "plane.so",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (vihar5…@plane.so), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:50.733Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "signoz--pranay-prateek",
+      "domain": "signoz.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.8,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Found {first} address published at https://signoz.io/about-us",
+        "Catch-all domain: the server also accepted a random address (pranay…@signoz.io), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:54.939Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "signoz--ankit-nayan",
+      "domain": "signoz.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (ankit3…@signoz.io), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:04:59.719Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "unacademy--gaurav-munjal",
+      "domain": "unacademy.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:05:04.036Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "unacademy--roman-saini",
+      "domain": "unacademy.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:05:08.794Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "unacademy--hemesh-singh",
+      "domain": "unacademy.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:05:13.109Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "krutrim--bhavish-aggarwal",
+      "domain": "olakrutrim.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (bhavis…@olakrutrim.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:17.621Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "dukaan--suumit-shah",
+      "domain": "mydukaan.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (suumit…@mydukaan.io), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:23.148Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "dukaan--subhash-choudhary",
+      "domain": "mydukaan.io",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (subhas…@mydukaan.io), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:28.226Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "juspay--vimal-kumar",
+      "domain": "juspay.in",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:05:32.538Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "juspay--sheetal-lalwani",
+      "domain": "juspay.in",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:05:37.595Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "simplismart--amritanshu-jain",
+      "domain": "simplismart.ai",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (amrita…@simplismart.ai), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:41.943Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "simplismart--devansh-ghatak",
+      "domain": "simplismart.ai",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (devans…@simplismart.ai), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:46.723Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "sprinto--girish-redekar",
+      "domain": "sprinto.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (girish…@sprinto.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:50.741Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "sprinto--raghuram-gururajan",
+      "domain": "sprinto.com",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.62,
+      "mxProvider": "Google Workspace",
+      "catchAll": true,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Catch-all domain: the server also accepted a random address (raghur…@sprinto.com), so SMTP cannot confirm a specific mailbox."
+      ],
+      "checkedAt": "2026-12-07T07:05:55.987Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "clevertap--sunil-thomas",
+      "domain": "clevertap.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:00.050Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "clevertap--anand-jain",
+      "domain": "clevertap.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:05.088Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "clevertap--suresh-kondamudi",
+      "domain": "clevertap.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:09.264Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "hevo--manish-jethani",
+      "domain": "hevodata.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.9,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases)."
+      ],
+      "checkedAt": "2026-12-07T07:06:13.443Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "hevo--sourabh-agarwal",
+      "domain": "hevodata.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:06:18.615Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "unknown"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "nurix--mukesh-bansal",
+      "domain": "nurix.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.9,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases)."
+      ],
+      "checkedAt": "2026-12-07T07:06:23.077Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "gnani--ganesh-gopalan",
+      "domain": "gnani.ai",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: gnani-ai.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To request rem…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:08:47.177Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "gnani--ananth-nagaraj",
+      "domain": "gnani.ai",
+      "pattern": "{first}",
+      "status": "likely",
+      "confidence": 0.52,
+      "mxProvider": "Microsoft 365",
+      "catchAll": null,
+      "evidence": [
+        "MX: gnani-ai.mail.protection.outlook.com (Microsoft 365)",
+        "Microsoft 365 refused to verify from this network (550: \"550 5.7.1 Service unavailable, Client host [our IP] blocked using Spamhaus. To request rem…\"). That's an IP-reputation block, not an answer about the mailbox. Re-run from a server with a clean static IP, or use a verification API."
+      ],
+      "checkedAt": "2026-12-07T07:08:50.576Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "blocked"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "blocked"
+        }
+      ]
+    },
+    {
+      "personId": "smallest--sudarshan-kamath",
+      "domain": "smallest.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:06:34.496Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "smallest--akshat-mandloi",
+      "domain": "smallest.ai",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: smtp.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:06:39.036Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "pocketfm--rohan-nayak",
+      "domain": "pocketfm.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 6 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:43.061Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "pocketfm--nishanth-ks",
+      "domain": "pocketfm.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 0 other patterns rejected.",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:47.959Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "pocketfm--prateek-dixit",
+      "domain": "pocketfm.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 500-1000: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:50.949Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "jar--nishchay-ag",
+      "domain": "myjar.app",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 0 other patterns rejected.",
+        "Team of 250-500: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:06:55.169Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        }
+      ]
+    },
+    {
+      "personId": "jar--misbah-ashraf",
+      "domain": "myjar.app",
+      "pattern": null,
+      "status": "invalid",
+      "confidence": 0,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "All common patterns were rejected. The founder may use a different domain or an uncommon format."
+      ],
+      "checkedAt": "2026-12-07T07:06:58.404Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "chargebee--krish-subramanian",
+      "domain": "chargebee.com",
+      "pattern": "{first}",
+      "status": "verified",
+      "confidence": 0.75,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first} (code 250); 5 other patterns rejected.",
+        "Also accepted: {first}.{last} (aliases).",
+        "Team of 1000+: a first-name-only mailbox could belong to a namesake, so confidence is capped."
+      ],
+      "checkedAt": "2026-12-07T07:07:02.360Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "chargebee--rajaraman-santhanam",
+      "domain": "chargebee.com",
+      "pattern": "{first}.{last}",
+      "status": "verified",
+      "confidence": 0.95,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "SMTP accepted {first}.{last} (code 250); 6 other patterns rejected."
+      ],
+      "checkedAt": "2026-12-07T07:07:11.926Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}.{last}",
+          "code": 250,
+          "verdict": "accepted"
+        },
+        {
+          "pattern": "{first}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}{l}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{f}.{last}",
+          "code": 550,
+          "verdict": "rejected"
+        },
+        {
+          "pattern": "{first}_{last}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "chargebee--thiyagarajan-t",
+      "domain": "chargebee.com",
+      "pattern": null,
+      "status": "invalid",
+      "confidence": 0,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "All common patterns were rejected. The founder may use a different domain or an uncommon format."
+      ],
+      "checkedAt": "2026-12-07T07:07:16.469Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    },
+    {
+      "personId": "chargebee--saravanan-kp",
+      "domain": "chargebee.com",
+      "pattern": null,
+      "status": "invalid",
+      "confidence": 0,
+      "mxProvider": "Google Workspace",
+      "catchAll": false,
+      "evidence": [
+        "MX: aspmx.l.google.com (Google Workspace)",
+        "Server rejects unknown mailboxes (not catch-all), so an accepted RCPT is a real signal.",
+        "All common patterns were rejected. The founder may use a different domain or an uncommon format."
+      ],
+      "checkedAt": "2026-12-07T07:07:19.148Z",
+      "probes": [
+        {
+          "pattern": "{first}",
+          "code": 550,
+          "verdict": "rejected"
+        }
+      ]
+    }
+  ]
+}

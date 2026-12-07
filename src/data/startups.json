@@ -1,0 +1,2725 @@
+[
+  {
+    "id": "sarvam",
+    "name": "Sarvam AI",
+    "domain": "sarvam.ai",
+    "oneLiner": "Full-stack generative AI for India: Indic LLMs, speech-to-text, text-to-speech and translation APIs.",
+    "sectors": [
+      "AI",
+      "LLMs",
+      "Voice AI",
+      "Indic languages"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2023,
+    "teamSize": "100-250",
+    "stack": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "Speech",
+      "APIs",
+      "Kubernetes"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Backend engineer",
+      "Full-stack engineer",
+      "Developer relations"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 5,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Building India's own foundation models and voice stack; developer-facing APIs mean full-stack and DevRel work sits close to the core.",
+    "sources": [
+      "https://www.sarvam.ai/about",
+      "https://en.wikipedia.org/wiki/Sarvam_AI"
+    ],
+    "founders": [
+      {
+        "name": "Vivek Raghavan",
+        "role": "Co-founder",
+        "education": [
+          "IIT Delhi",
+          "Carnegie Mellon University"
+        ],
+        "companies": [
+          "UIDAI (Aadhaar)",
+          "EkStep Foundation"
+        ],
+        "bio": "Spent over a decade as a volunteer technology lead on Aadhaar and India's digital public infrastructure before co-founding Sarvam."
+      },
+      {
+        "name": "Pratyush Kumar",
+        "role": "Co-founder",
+        "education": [
+          "IIT Bombay",
+          "ETH Zurich"
+        ],
+        "companies": [
+          "IBM Research",
+          "Microsoft Research",
+          "AI4Bharat"
+        ],
+        "bio": "Researcher who co-founded AI4Bharat at IIT Madras, the open-source Indic language AI initiative, before Sarvam."
+      }
+    ]
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "domain": "postman.com",
+    "oneLiner": "The API platform used by 30M+ developers to design, test, document and monitor APIs.",
+    "sectors": [
+      "Developer tools",
+      "APIs",
+      "SaaS"
+    ],
+    "stage": "Series D",
+    "city": "Bengaluru",
+    "founded": 2014,
+    "teamSize": "500-1000",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "React",
+      "Electron",
+      "TypeScript",
+      "APIs"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer",
+      "Developer advocate"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 2
+    },
+    "why": "A global devtool built from Bengaluru by engineers for engineers; a product most full-stack developers already use every day.",
+    "sources": [
+      "https://www.postman.com/company/about-postman/",
+      "https://en.wikipedia.org/wiki/Postman_(software)"
+    ],
+    "founders": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO & Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Yahoo"
+        ],
+        "bio": "Started Postman as a side project Chrome extension to make API testing less painful."
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "CTO & Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Yahoo"
+        ],
+        "bio": "Leads engineering at Postman; previously an engineer at Yahoo."
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Yahoo"
+        ],
+        "bio": "Co-founder who worked on Postman's early product and platform."
+      }
+    ]
+  },
+  {
+    "id": "razorpay",
+    "name": "Razorpay",
+    "domain": "razorpay.com",
+    "oneLiner": "Payments and banking infrastructure for Indian businesses: gateway, payouts, payroll and neobanking.",
+    "sectors": [
+      "Fintech",
+      "Payments",
+      "Infrastructure"
+    ],
+    "stage": "Series F",
+    "city": "Bengaluru",
+    "founded": 2014,
+    "teamSize": "1000+",
+    "stack": [
+      "Go",
+      "PHP",
+      "React",
+      "Kubernetes",
+      "AWS",
+      "APIs"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 2
+    },
+    "why": "YC-backed (W15) payments infra at India scale; strong engineering blog and a large, structured intern program.",
+    "sources": [
+      "https://razorpay.com/about/",
+      "https://www.ycombinator.com/companies/razorpay"
+    ],
+    "founders": [
+      {
+        "name": "Harshil Mathur",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Roorkee"
+        ],
+        "companies": [
+          "Schlumberger"
+        ],
+        "bio": "Left Schlumberger to start Razorpay after struggling to accept online payments for a side project."
+      },
+      {
+        "name": "Shashank Kumar",
+        "role": "MD & Co-founder",
+        "education": [
+          "IIT Roorkee"
+        ],
+        "companies": [
+          "Microsoft"
+        ],
+        "bio": "Co-founded Razorpay with his IIT Roorkee batchmate; leads product and technology."
+      }
+    ]
+  },
+  {
+    "id": "hasura",
+    "name": "Hasura",
+    "domain": "hasura.io",
+    "oneLiner": "Instant GraphQL and data APIs on top of Postgres and other databases; open source.",
+    "sectors": [
+      "Developer tools",
+      "Open source",
+      "APIs",
+      "Data"
+    ],
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "founded": 2017,
+    "teamSize": "100-250",
+    "stack": [
+      "Haskell",
+      "Rust",
+      "TypeScript",
+      "GraphQL",
+      "Postgres",
+      "React"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Developer advocate"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 3,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Deeply technical open-source company with a global community; a rare place to work on Haskell and Rust from India.",
+    "sources": [
+      "https://hasura.io/about",
+      "https://github.com/hasura/graphql-engine"
+    ],
+    "founders": [
+      {
+        "name": "Tanmai Gopal",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Madras"
+        ],
+        "companies": [],
+        "bio": "Built Hasura's open-source GraphQL engine, one of the most-starred GraphQL projects on GitHub."
+      },
+      {
+        "name": "Rajoshi Ghosh",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Hasura and leads marketing and community."
+      }
+    ]
+  },
+  {
+    "id": "browserstack",
+    "name": "BrowserStack",
+    "domain": "browserstack.com",
+    "oneLiner": "Cloud testing platform: real browsers and devices for manual and automated testing.",
+    "sectors": [
+      "Developer tools",
+      "Testing",
+      "SaaS"
+    ],
+    "stage": "Series B",
+    "city": "Mumbai",
+    "founded": 2011,
+    "teamSize": "1000+",
+    "stack": [
+      "Ruby",
+      "Node.js",
+      "Selenium",
+      "Go",
+      "React"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "SDET",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Bootstrapped to profitability before raising; a global devtools business run by two IIT Bombay engineers.",
+    "sources": [
+      "https://www.browserstack.com/company",
+      "https://en.wikipedia.org/wiki/BrowserStack"
+    ],
+    "founders": [
+      {
+        "name": "Ritesh Arora",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [],
+        "bio": "Co-founded BrowserStack to remove the pain of cross-browser testing."
+      },
+      {
+        "name": "Nakul Aggarwal",
+        "role": "CTO & Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [],
+        "bio": "Leads BrowserStack's engineering and infrastructure."
+      }
+    ]
+  },
+  {
+    "id": "lambdatest",
+    "name": "LambdaTest",
+    "domain": "lambdatest.com",
+    "oneLiner": "AI-native test orchestration and execution cloud (HyperExecute, KaneAI) for web and mobile apps.",
+    "sectors": [
+      "Developer tools",
+      "Testing",
+      "AI"
+    ],
+    "stage": "Series D",
+    "city": "Noida",
+    "founded": 2017,
+    "teamSize": "500-1000",
+    "stack": [
+      "Go",
+      "Node.js",
+      "React",
+      "Selenium",
+      "Kubernetes",
+      "LLMs"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "A global devtool headquartered in Noida, close to home in Delhi NCR, now shipping agentic AI testing (KaneAI).",
+    "sources": [
+      "https://www.lambdatest.com/about",
+      "https://en.wikipedia.org/wiki/LambdaTest"
+    ],
+    "founders": [
+      {
+        "name": "Asad Khan",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Serial founder who co-founded LambdaTest to make testing faster for developers."
+      },
+      {
+        "name": "Jay Singh",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder who leads growth at LambdaTest."
+      },
+      {
+        "name": "Mayank Bhola",
+        "role": "Co-founder & Head of Product",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading product at LambdaTest."
+      }
+    ]
+  },
+  {
+    "id": "groww",
+    "name": "Groww",
+    "domain": "groww.in",
+    "oneLiner": "Investing platform for stocks, mutual funds and more, used by tens of millions of Indians.",
+    "sectors": [
+      "Fintech",
+      "Investing",
+      "Consumer"
+    ],
+    "stage": "Listed",
+    "city": "Bengaluru",
+    "founded": 2016,
+    "teamSize": "1000+",
+    "stack": [
+      "Java",
+      "Go",
+      "React",
+      "Kotlin",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 5,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Consumer fintech with obsessive product focus; built by ex-Flipkart operators and still founder-run.",
+    "sources": [
+      "https://groww.in/about-us",
+      "https://en.wikipedia.org/wiki/Groww"
+    ],
+    "founders": [
+      {
+        "name": "Lalit Keshre",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Former Flipkart product leader who co-founded Groww to make investing simple."
+      },
+      {
+        "name": "Harsh Jain",
+        "role": "COO & Co-founder",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Co-founder; ex-Flipkart."
+      },
+      {
+        "name": "Ishan Bansal",
+        "role": "Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Co-founder; ex-Flipkart, leads finance and strategy."
+      },
+      {
+        "name": "Neeraj Singh",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Co-founder leading engineering; ex-Flipkart."
+      }
+    ]
+  },
+  {
+    "id": "meesho",
+    "name": "Meesho",
+    "domain": "meesho.com",
+    "oneLiner": "Zero-commission e-commerce marketplace for Bharat's small sellers and value-seeking shoppers.",
+    "sectors": [
+      "E-commerce",
+      "Consumer",
+      "Marketplace"
+    ],
+    "stage": "Listed",
+    "city": "Bengaluru",
+    "founded": 2015,
+    "teamSize": "1000+",
+    "stack": [
+      "Java",
+      "Kotlin",
+      "React",
+      "Machine learning",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Data scientist",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 5,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "YC S16 alum building commerce for the next 500M Indian internet users; huge-scale ML and systems problems.",
+    "sources": [
+      "https://www.meesho.com/about-us",
+      "https://www.ycombinator.com/companies/meesho"
+    ],
+    "founders": [
+      {
+        "name": "Vidit Aatrey",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "ITC",
+          "InMobi"
+        ],
+        "bio": "IIT Delhi graduate who worked at ITC and InMobi before founding Meesho."
+      },
+      {
+        "name": "Sanjeev Barnwal",
+        "role": "CTO & Co-founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "Sony"
+        ],
+        "bio": "IIT Delhi batchmate of Vidit; worked at Sony in Japan before Meesho."
+      }
+    ]
+  },
+  {
+    "id": "zepto",
+    "name": "Zepto",
+    "domain": "zeptonow.com",
+    "oneLiner": "10-minute grocery and essentials delivery across Indian cities.",
+    "sectors": [
+      "Quick commerce",
+      "Consumer",
+      "Logistics"
+    ],
+    "stage": "Late stage",
+    "city": "Mumbai",
+    "founded": 2021,
+    "teamSize": "1000+",
+    "stack": [
+      "Java",
+      "Kotlin",
+      "React Native",
+      "Go",
+      "Machine learning"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Product analyst",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 5,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Young founders, extreme pace; a crash course in operating at scale. YC W21.",
+    "sources": [
+      "https://www.zeptonow.com/",
+      "https://www.ycombinator.com/companies/zepto"
+    ],
+    "founders": [
+      {
+        "name": "Aadit Palicha",
+        "role": "CEO & Co-founder",
+        "education": [
+          "Stanford University"
+        ],
+        "companies": [],
+        "bio": "Dropped out of Stanford to start Zepto at 19."
+      },
+      {
+        "name": "Kaivalya Vohra",
+        "role": "CTO & Co-founder",
+        "education": [
+          "Stanford University"
+        ],
+        "companies": [],
+        "bio": "Stanford dropout who leads Zepto's technology."
+      }
+    ]
+  },
+  {
+    "id": "cred",
+    "name": "CRED",
+    "domain": "cred.club",
+    "oneLiner": "Members-only club rewarding creditworthy Indians for paying bills, with payments, credit and commerce.",
+    "sectors": [
+      "Fintech",
+      "Consumer",
+      "Design"
+    ],
+    "stage": "Late stage",
+    "city": "Bengaluru",
+    "founded": 2018,
+    "teamSize": "500-1000",
+    "stack": [
+      "Kotlin",
+      "Go",
+      "React",
+      "Flutter",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer",
+      "Designer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Arguably the highest design bar in Indian consumer tech; a talent-dense team.",
+    "sources": [
+      "https://cred.club/about",
+      "https://en.wikipedia.org/wiki/CRED_(company)"
+    ],
+    "founders": [
+      {
+        "name": "Kunal Shah",
+        "role": "Founder & CEO",
+        "education": [
+          "Wilson College, Mumbai"
+        ],
+        "companies": [
+          "FreeCharge"
+        ],
+        "bio": "Philosophy graduate who co-founded FreeCharge (acquired by Snapdeal) before starting CRED."
+      }
+    ]
+  },
+  {
+    "id": "scaler",
+    "name": "Scaler",
+    "domain": "scaler.com",
+    "oneLiner": "Upskilling programs and a school of technology for software engineers; the team behind InterviewBit.",
+    "sectors": [
+      "Edtech",
+      "Careers"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2019,
+    "teamSize": "500-1000",
+    "stack": [
+      "Ruby on Rails",
+      "React",
+      "Node.js",
+      "Python"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Content engineer",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Founded by two engineers who obsess over how developers learn and get hired; close to Proofr's own careers space.",
+    "sources": [
+      "https://www.scaler.com/about/",
+      "https://www.interviewbit.com/"
+    ],
+    "founders": [
+      {
+        "name": "Abhimanyu Saxena",
+        "role": "Co-founder",
+        "education": [
+          "IIIT Hyderabad"
+        ],
+        "companies": [
+          "Fab.com"
+        ],
+        "bio": "Led engineering at Fab.com in New York before co-founding InterviewBit and Scaler."
+      },
+      {
+        "name": "Anshuman Singh",
+        "role": "Co-founder",
+        "education": [
+          "IIIT Hyderabad"
+        ],
+        "companies": [
+          "Facebook"
+        ],
+        "bio": "Early engineer at Facebook (Messenger) before co-founding InterviewBit and Scaler."
+      }
+    ]
+  },
+  {
+    "id": "smallcase",
+    "name": "smallcase",
+    "domain": "smallcase.com",
+    "oneLiner": "Model portfolios of stocks and ETFs, plus investing APIs for brokers and wealth platforms.",
+    "sectors": [
+      "Fintech",
+      "Investing",
+      "APIs"
+    ],
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "founded": 2015,
+    "teamSize": "250-500",
+    "stack": [
+      "Node.js",
+      "React",
+      "Go",
+      "MongoDB",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Mid-sized, product-led fintech with an API platform; small enough that new engineers ship real features.",
+    "sources": [
+      "https://www.smallcase.com/about",
+      "https://en.wikipedia.org/wiki/Smallcase"
+    ],
+    "founders": [
+      {
+        "name": "Vasanth Kamath",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [
+          "Credit Suisse"
+        ],
+        "bio": "IIT Kharagpur alum who worked in markets before co-founding smallcase."
+      },
+      {
+        "name": "Anugrah Shrivastava",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "bio": "IIT Kharagpur alum and co-founder of smallcase."
+      },
+      {
+        "name": "Rohan Gupta",
+        "role": "COO & Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "bio": "IIT Kharagpur alum and co-founder of smallcase."
+      }
+    ]
+  },
+  {
+    "id": "rapido",
+    "name": "Rapido",
+    "domain": "rapido.bike",
+    "oneLiner": "India's largest bike-taxi app, now also autos and cabs on a subscription model for drivers.",
+    "sectors": [
+      "Mobility",
+      "Consumer",
+      "Marketplace"
+    ],
+    "stage": "Late stage",
+    "city": "Bengaluru",
+    "founded": 2015,
+    "teamSize": "1000+",
+    "stack": [
+      "Go",
+      "Java",
+      "React Native",
+      "Kafka",
+      "Machine learning"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Data engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 5,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Marketplace and real-time dispatch problems at Bharat scale.",
+    "sources": [
+      "https://www.rapido.bike/",
+      "https://en.wikipedia.org/wiki/Rapido_(company)"
+    ],
+    "founders": [
+      {
+        "name": "Aravind Sanka",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "bio": "IIT Kharagpur alum who co-founded Rapido."
+      },
+      {
+        "name": "Pavan Guntupalli",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "bio": "IIT Kharagpur alum who co-founded Rapido."
+      },
+      {
+        "name": "Rishikesh SR",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Rapido."
+      }
+    ]
+  },
+  {
+    "id": "skyroot",
+    "name": "Skyroot Aerospace",
+    "domain": "skyroot.in",
+    "oneLiner": "Private orbital launch vehicles (Vikram series); launched India's first private rocket in 2022.",
+    "sectors": [
+      "Spacetech",
+      "Deep tech",
+      "Hardware"
+    ],
+    "stage": "Series C",
+    "city": "Hyderabad",
+    "founded": 2018,
+    "teamSize": "250-500",
+    "stack": [
+      "C++",
+      "Python",
+      "Embedded",
+      "Simulation"
+    ],
+    "hiringFor": [
+      "Software engineer (avionics)",
+      "Embedded engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Literally rocket science; software for flight and ground systems is a unique craft.",
+    "sources": [
+      "https://skyroot.in/",
+      "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+    ],
+    "founders": [
+      {
+        "name": "Pawan Kumar Chandana",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [
+          "ISRO"
+        ],
+        "bio": "Former ISRO scientist who co-founded Skyroot."
+      },
+      {
+        "name": "Naga Bharath Daka",
+        "role": "COO & Co-founder",
+        "education": [],
+        "companies": [
+          "ISRO"
+        ],
+        "bio": "Former ISRO engineer who co-founded Skyroot."
+      }
+    ]
+  },
+  {
+    "id": "pixxel",
+    "name": "Pixxel",
+    "domain": "pixxel.space",
+    "oneLiner": "Hyperspectral imaging satellite constellation and an Earth-observation analytics platform.",
+    "sectors": [
+      "Spacetech",
+      "Deep tech",
+      "AI"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2019,
+    "teamSize": "100-250",
+    "stack": [
+      "Python",
+      "React",
+      "Machine learning",
+      "Geospatial"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "ML engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 4
+    },
+    "why": "Started by two BITS students; satellites plus a SaaS platform means space-grade full-stack problems.",
+    "sources": [
+      "https://www.pixxel.space/about-us",
+      "https://en.wikipedia.org/wiki/Pixxel"
+    ],
+    "founders": [
+      {
+        "name": "Awais Ahmed",
+        "role": "CEO & Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [],
+        "bio": "Started Pixxel while a student at BITS Pilani."
+      },
+      {
+        "name": "Kshitij Khandelwal",
+        "role": "CTO & Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [],
+        "bio": "BITS Pilani alum leading Pixxel's technology."
+      }
+    ]
+  },
+  {
+    "id": "pw",
+    "name": "Physics Wallah",
+    "domain": "pw.live",
+    "oneLiner": "Affordable online and offline test-prep for JEE, NEET and more, at massive scale.",
+    "sectors": [
+      "Edtech",
+      "Consumer"
+    ],
+    "stage": "Listed",
+    "city": "Noida",
+    "founded": 2020,
+    "teamSize": "1000+",
+    "stack": [
+      "Node.js",
+      "React",
+      "Video streaming",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer",
+      "SDE intern"
+    ],
+    "curation": {
+      "engineering": 3,
+      "growth": 5,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Noida-headquartered; live video and learning at the scale of millions of students.",
+    "sources": [
+      "https://www.pw.live/about-us",
+      "https://en.wikipedia.org/wiki/Physics_Wallah"
+    ],
+    "founders": [
+      {
+        "name": "Alakh Pandey",
+        "role": "Founder & CEO",
+        "education": [
+          "HBTI Kanpur"
+        ],
+        "companies": [],
+        "bio": "Started as a YouTube physics teacher in Prayagraj and built PW into an edtech unicorn."
+      },
+      {
+        "name": "Prateek Maheshwari",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder who built PW's technology platform."
+      }
+    ]
+  },
+  {
+    "id": "zoho",
+    "name": "Zoho",
+    "domain": "zoho.com",
+    "oneLiner": "50+ business apps (CRM, mail, books, people) built in-house and bootstrapped from Chennai.",
+    "sectors": [
+      "SaaS",
+      "B2B",
+      "Bootstrapped"
+    ],
+    "stage": "Bootstrapped",
+    "city": "Chennai",
+    "founded": 1996,
+    "teamSize": "1000+",
+    "stack": [
+      "Java",
+      "JavaScript",
+      "C++",
+      "Deluge"
+    ],
+    "hiringFor": [
+      "Software developer",
+      "Member technical staff"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Profitable, bootstrapped and long-term; builds its own stack end to end, including rural offices.",
+    "sources": [
+      "https://www.zoho.com/aboutus.html",
+      "https://en.wikipedia.org/wiki/Zoho_Corporation"
+    ],
+    "founders": [
+      {
+        "name": "Sridhar Vembu",
+        "role": "Co-founder & Chief Scientist",
+        "education": [
+          "IIT Madras",
+          "Princeton University"
+        ],
+        "companies": [
+          "Qualcomm"
+        ],
+        "bio": "Left Qualcomm to start what became Zoho; now leads R&D from rural Tamil Nadu."
+      }
+    ],
+    "altDomains": [
+      "zohocorp.com"
+    ]
+  },
+  {
+    "id": "frappe",
+    "name": "Frappe",
+    "domain": "frappe.io",
+    "oneLiner": "Open-source ERPNext, the Frappe low-code framework, and Frappe Cloud hosting.",
+    "sectors": [
+      "Open source",
+      "SaaS",
+      "ERP"
+    ],
+    "stage": "Bootstrapped",
+    "city": "Mumbai",
+    "founded": 2008,
+    "teamSize": "50-100",
+    "stack": [
+      "Python",
+      "JavaScript",
+      "Vue",
+      "MariaDB",
+      "Redis"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Open-source developer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "Small, fully open-source team where contributions are public from day one; founder is reachable.",
+    "sources": [
+      "https://frappe.io/about",
+      "https://github.com/frappe/erpnext"
+    ],
+    "founders": [
+      {
+        "name": "Rushabh Mehta",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": [],
+        "bio": "Built ERPNext as open source and has run Frappe on open-source principles since 2008."
+      }
+    ]
+  },
+  {
+    "id": "zerodha",
+    "name": "Zerodha",
+    "domain": "zerodha.com",
+    "oneLiner": "India's largest stock broker by active clients; bootstrapped, profitable and engineering-led.",
+    "sectors": [
+      "Fintech",
+      "Investing",
+      "Bootstrapped",
+      "Open source"
+    ],
+    "stage": "Bootstrapped",
+    "city": "Bengaluru",
+    "founded": 2010,
+    "teamSize": "1000+",
+    "stack": [
+      "Go",
+      "Python",
+      "Vue",
+      "Postgres",
+      "Open source"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Open-source developer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 3,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Tiny tech team (relative to scale) that builds and open-sources its own tools (listmonk, dungbeetle).",
+    "sources": [
+      "https://zerodha.com/about/",
+      "https://zerodha.tech/"
+    ],
+    "founders": [
+      {
+        "name": "Nithin Kamath",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": [],
+        "bio": "Trader for over a decade before founding Zerodha to make broking cheaper and transparent."
+      },
+      {
+        "name": "Nikhil Kamath",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Zerodha and True Beacon."
+      },
+      {
+        "name": "Kailash Nadh",
+        "role": "CTO",
+        "education": [],
+        "companies": [],
+        "bio": "Leads Zerodha's tech team and its open-source work, including listmonk."
+      }
+    ]
+  },
+  {
+    "id": "atlan",
+    "name": "Atlan",
+    "domain": "atlan.com",
+    "oneLiner": "Active metadata platform: a data catalog and governance layer for modern data and AI teams.",
+    "sectors": [
+      "Data",
+      "AI",
+      "SaaS",
+      "B2B"
+    ],
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "founded": 2019,
+    "teamSize": "250-500",
+    "stack": [
+      "Python",
+      "Java",
+      "React",
+      "TypeScript",
+      "Kubernetes"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Global B2B SaaS from India with a strong remote-first culture; named a leader in data governance.",
+    "sources": [
+      "https://atlan.com/about/",
+      "https://en.wikipedia.org/wiki/Atlan_(company)"
+    ],
+    "founders": [
+      {
+        "name": "Prukalpa Sankar",
+        "role": "Co-founder",
+        "education": [
+          "Nanyang Technological University"
+        ],
+        "companies": [
+          "SocialCops"
+        ],
+        "bio": "Co-founded SocialCops, a data-for-good company, before building Atlan."
+      },
+      {
+        "name": "Varun Banka",
+        "role": "Co-founder",
+        "education": [
+          "Nanyang Technological University"
+        ],
+        "companies": [
+          "SocialCops"
+        ],
+        "bio": "Co-founded SocialCops and then Atlan with Prukalpa."
+      }
+    ]
+  },
+  {
+    "id": "emergent",
+    "name": "Emergent",
+    "domain": "emergent.sh",
+    "oneLiner": "Agentic vibe-coding platform: describe an app, and AI agents build, test and deploy it.",
+    "sectors": [
+      "AI",
+      "AI agents",
+      "Developer tools"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2024,
+    "teamSize": "50-100",
+    "stack": [
+      "Python",
+      "TypeScript",
+      "React",
+      "LLMs",
+      "Kubernetes"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Full-stack engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 5,
+      "learning": 5,
+      "access": 4
+    },
+    "why": "YC S24 AI agents company growing fast; small team working at the frontier of agentic coding.",
+    "sources": [
+      "https://emergent.sh/",
+      "https://www.ycombinator.com/companies/emergent"
+    ],
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [
+          "Dunzo"
+        ],
+        "bio": "Co-founder and former CTO of Dunzo before starting Emergent with his brother Madhav."
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading Emergent's AI agent research and engineering."
+      }
+    ]
+  },
+  {
+    "id": "composio",
+    "name": "Composio",
+    "domain": "composio.dev",
+    "oneLiner": "Integration and tool-calling platform that connects AI agents to 250+ apps.",
+    "sectors": [
+      "AI",
+      "AI agents",
+      "Developer tools"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2023,
+    "teamSize": "25-50",
+    "stack": [
+      "Python",
+      "TypeScript",
+      "LLMs",
+      "LangChain",
+      "LangGraph",
+      "APIs"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Full-stack engineer",
+      "Developer relations"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 5,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "Infra for AI agents (works with LangGraph, CrewAI); small team where an agent-builder can contribute on day one.",
+    "sources": [
+      "https://composio.dev/",
+      "https://github.com/ComposioHQ/composio"
+    ],
+    "founders": [
+      {
+        "name": "Soham Ganatra",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Composio to give AI agents reliable access to real-world tools."
+      },
+      {
+        "name": "Karan Vaidya",
+        "role": "CTO & Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Rubrik"
+        ],
+        "bio": "IIT Bombay alum and ex-Rubrik engineer leading Composio's platform."
+      }
+    ]
+  },
+  {
+    "id": "leena",
+    "name": "Leena AI",
+    "domain": "leena.ai",
+    "oneLiner": "Agentic AI colleague for employees: autonomous IT and HR help-desk resolution for enterprises.",
+    "sectors": [
+      "AI",
+      "AI agents",
+      "HR tech",
+      "B2B"
+    ],
+    "stage": "Series B",
+    "city": "Gurugram",
+    "founded": 2015,
+    "teamSize": "250-500",
+    "stack": [
+      "Python",
+      "LLMs",
+      "Node.js",
+      "React",
+      "RAG"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Full-stack engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Enterprise agentic AI with an India team in Gurugram; YC S18; RAG and agent work in production.",
+    "sources": [
+      "https://leena.ai/about-us",
+      "https://www.ycombinator.com/companies/leena-ai"
+    ],
+    "founders": [
+      {
+        "name": "Adit Jain",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [],
+        "bio": "Started Leena AI out of IIT Delhi."
+      },
+      {
+        "name": "Anand Prakash",
+        "role": "Co-founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [],
+        "bio": "IIT Delhi alum and co-founder of Leena AI."
+      },
+      {
+        "name": "Mayank Goyal",
+        "role": "Co-founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [],
+        "bio": "IIT Delhi alum and co-founder of Leena AI."
+      }
+    ]
+  },
+  {
+    "id": "giga",
+    "name": "Giga",
+    "domain": "gigaml.com",
+    "oneLiner": "AI voice agents that handle enterprise customer support calls end to end.",
+    "sectors": [
+      "AI",
+      "Voice AI",
+      "AI agents",
+      "B2B"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2023,
+    "teamSize": "25-50",
+    "stack": [
+      "Python",
+      "LLMs",
+      "Speech",
+      "TypeScript"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Full-stack engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 5,
+      "learning": 5,
+      "access": 4
+    },
+    "why": "YC W23 voice-agent company founded by IIT Kharagpur dropouts; customer-servicing agents in production.",
+    "sources": [
+      "https://gigaml.com/",
+      "https://www.ycombinator.com/companies/giga-ml"
+    ],
+    "founders": [
+      {
+        "name": "Varun Vummadi",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "bio": "Left IIT Kharagpur to build Giga."
+      },
+      {
+        "name": "Esha Manideep Dinne",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [],
+        "bio": "Co-founded Giga with Varun after IIT Kharagpur."
+      }
+    ]
+  },
+  {
+    "id": "ather",
+    "name": "Ather Energy",
+    "domain": "atherenergy.com",
+    "oneLiner": "Smart electric scooters and the Ather Grid fast-charging network, designed in-house.",
+    "sectors": [
+      "EV",
+      "Hardware",
+      "Deep tech"
+    ],
+    "stage": "Listed",
+    "city": "Bengaluru",
+    "founded": 2013,
+    "teamSize": "1000+",
+    "stack": [
+      "Embedded",
+      "Android",
+      "React",
+      "Python",
+      "IoT"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Embedded engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Full-stack product company: hardware, firmware, apps and cloud all built in-house.",
+    "sources": [
+      "https://www.atherenergy.com/about-us",
+      "https://en.wikipedia.org/wiki/Ather_Energy"
+    ],
+    "founders": [
+      {
+        "name": "Tarun Mehta",
+        "role": "CEO & Co-founder",
+        "education": [
+          "IIT Madras"
+        ],
+        "companies": [],
+        "bio": "Started Ather as an IIT Madras-incubated project."
+      },
+      {
+        "name": "Swapnil Jain",
+        "role": "CTO & Co-founder",
+        "education": [
+          "IIT Madras"
+        ],
+        "companies": [],
+        "bio": "IIT Madras alum leading Ather's technology."
+      }
+    ]
+  },
+  {
+    "id": "ultrahuman",
+    "name": "Ultrahuman",
+    "domain": "ultrahuman.com",
+    "oneLiner": "Health wearables (Ring AIR) and metabolic tracking, built in India and sold globally.",
+    "sectors": [
+      "Healthtech",
+      "Hardware",
+      "Consumer"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2019,
+    "teamSize": "250-500",
+    "stack": [
+      "Swift",
+      "Kotlin",
+      "Python",
+      "Embedded",
+      "Machine learning"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Mobile engineer",
+      "Data scientist"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 5,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Consumer hardware plus data science; one of the few Indian hardware brands winning globally.",
+    "sources": [
+      "https://www.ultrahuman.com/about/"
+    ],
+    "founders": [
+      {
+        "name": "Mohit Kumar",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [
+          "Runnr"
+        ],
+        "bio": "Previously co-founded Runnr, acquired by Zomato."
+      },
+      {
+        "name": "Vatsal Singhal",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading Ultrahuman's technology."
+      }
+    ]
+  },
+  {
+    "id": "udaan",
+    "name": "Udaan",
+    "domain": "udaan.com",
+    "oneLiner": "B2B e-commerce platform for small retailers across India.",
+    "sectors": [
+      "E-commerce",
+      "B2B",
+      "Marketplace"
+    ],
+    "stage": "Late stage",
+    "city": "Bengaluru",
+    "founded": 2016,
+    "teamSize": "1000+",
+    "stack": [
+      "Kotlin",
+      "Java",
+      "React",
+      "Azure"
+    ],
+    "hiringFor": [
+      "Software engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Founded by Flipkart's former CTO; deep supply-chain and credit tech.",
+    "sources": [
+      "https://udaan.com/",
+      "https://en.wikipedia.org/wiki/Udaan_(company)"
+    ],
+    "founders": [
+      {
+        "name": "Amod Malviya",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Former CTO of Flipkart who co-founded Udaan."
+      },
+      {
+        "name": "Sujeet Kumar",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Ex-Flipkart operations leader; co-founder of Udaan."
+      },
+      {
+        "name": "Vaibhav Gupta",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ],
+        "bio": "Ex-Flipkart; co-founder and CEO of Udaan."
+      }
+    ]
+  },
+  {
+    "id": "spinny",
+    "name": "Spinny",
+    "domain": "spinny.com",
+    "oneLiner": "Full-stack used-car buying and selling platform with inspection, financing and warranty.",
+    "sectors": [
+      "Auto",
+      "Consumer",
+      "Marketplace"
+    ],
+    "stage": "Late stage",
+    "city": "Gurugram",
+    "founded": 2015,
+    "teamSize": "1000+",
+    "stack": [
+      "Python",
+      "Django",
+      "React",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 3,
+      "growth": 4,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Gurugram-headquartered; complex marketplace plus operations tech, close to home.",
+    "sources": [
+      "https://www.spinny.com/about-us/",
+      "https://en.wikipedia.org/wiki/Spinny"
+    ],
+    "founders": [
+      {
+        "name": "Niraj Singh",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": [],
+        "bio": "Founded Spinny to bring trust to used-car buying."
+      }
+    ]
+  },
+  {
+    "id": "darwinbox",
+    "name": "Darwinbox",
+    "domain": "darwinbox.com",
+    "oneLiner": "Cloud HR platform (HCM) for large enterprises across Asia, from hire to retire.",
+    "sectors": [
+      "HR tech",
+      "SaaS",
+      "B2B"
+    ],
+    "stage": "Series D",
+    "city": "Hyderabad",
+    "founded": 2015,
+    "teamSize": "1000+",
+    "stack": [
+      "PHP",
+      "Java",
+      "React",
+      "Machine learning"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Enterprise SaaS unicorn competing with global HR suites; hiring-adjacent, like Proofr's world.",
+    "sources": [
+      "https://darwinbox.com/about-us",
+      "https://en.wikipedia.org/wiki/Darwinbox"
+    ],
+    "founders": [
+      {
+        "name": "Chaitanya Peddi",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Darwinbox."
+      },
+      {
+        "name": "Jayant Paleti",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Darwinbox."
+      },
+      {
+        "name": "Rohit Chennamaneni",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Darwinbox, leading product."
+      }
+    ]
+  },
+  {
+    "id": "appsmith",
+    "name": "Appsmith",
+    "domain": "appsmith.com",
+    "oneLiner": "Open-source low-code platform for building internal tools, admin panels and AI agents.",
+    "sectors": [
+      "Developer tools",
+      "Open source",
+      "Low-code"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2019,
+    "teamSize": "100-250",
+    "stack": [
+      "Java",
+      "Spring",
+      "React",
+      "TypeScript",
+      "MongoDB"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 5,
+      "access": 4
+    },
+    "why": "Popular open-source React/TypeScript codebase; contributions are visible and reviewable.",
+    "sources": [
+      "https://www.appsmith.com/about",
+      "https://github.com/appsmithorg/appsmith"
+    ],
+    "founders": [
+      {
+        "name": "Abhishek Nayak",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Appsmith after building internal tools the hard way."
+      },
+      {
+        "name": "Arpit Mohan",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading engineering at Appsmith."
+      },
+      {
+        "name": "Nikhil Nandagopal",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Appsmith, leading product."
+      }
+    ]
+  },
+  {
+    "id": "tooljet",
+    "name": "ToolJet",
+    "domain": "tooljet.com",
+    "oneLiner": "Open-source low-code platform for internal tools, workflows and AI apps.",
+    "sectors": [
+      "Developer tools",
+      "Open source",
+      "Low-code"
+    ],
+    "stage": "Series A",
+    "city": "Kochi",
+    "founded": 2021,
+    "teamSize": "50-100",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "Postgres"
+    ],
+    "hiringFor": [
+      "Full-stack engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "Started as a solo open-source project from Kerala; small team, Node + React stack.",
+    "sources": [
+      "https://www.tooljet.com/about",
+      "https://github.com/ToolJet/ToolJet"
+    ],
+    "founders": [
+      {
+        "name": "Navaneeth Padanna Kalathil",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": [],
+        "bio": "Built ToolJet as an open-source side project before raising from Nexus."
+      }
+    ]
+  },
+  {
+    "id": "plane",
+    "name": "Plane",
+    "domain": "plane.so",
+    "oneLiner": "Open-source project management (a Jira/Linear alternative) for software teams.",
+    "sectors": [
+      "Developer tools",
+      "Open source",
+      "SaaS"
+    ],
+    "stage": "Series A",
+    "city": "Hyderabad",
+    "founded": 2022,
+    "teamSize": "25-50",
+    "stack": [
+      "Python",
+      "Django",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Postgres"
+    ],
+    "hiringFor": [
+      "Full-stack engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "One of the fastest-growing open-source repos from India; Next.js/TypeScript stack, tiny team.",
+    "sources": [
+      "https://plane.so/about",
+      "https://github.com/makeplane/plane"
+    ],
+    "founders": [
+      {
+        "name": "Vamsi Kurama",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Plane with his brother Vihar."
+      },
+      {
+        "name": "Vihar Kurama",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Plane."
+      }
+    ]
+  },
+  {
+    "id": "signoz",
+    "name": "SigNoz",
+    "domain": "signoz.io",
+    "oneLiner": "Open-source, OpenTelemetry-native observability: logs, metrics and traces in one place.",
+    "sectors": [
+      "Developer tools",
+      "Open source",
+      "Observability"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2021,
+    "teamSize": "25-50",
+    "stack": [
+      "Go",
+      "React",
+      "TypeScript",
+      "ClickHouse",
+      "OpenTelemetry"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "YC W21; small open-source infra team where every engineer touches the core product.",
+    "sources": [
+      "https://signoz.io/about-us/",
+      "https://github.com/SigNoz/signoz"
+    ],
+    "founders": [
+      {
+        "name": "Pranay Prateek",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded SigNoz to make observability open and affordable."
+      },
+      {
+        "name": "Ankit Nayan",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading SigNoz engineering."
+      }
+    ]
+  },
+  {
+    "id": "unacademy",
+    "name": "Unacademy",
+    "domain": "unacademy.com",
+    "oneLiner": "Online learning platform for competitive exams, with live classes from top educators.",
+    "sectors": [
+      "Edtech",
+      "Consumer"
+    ],
+    "stage": "Late stage",
+    "city": "Bengaluru",
+    "founded": 2015,
+    "teamSize": "1000+",
+    "stack": [
+      "Python",
+      "Go",
+      "React",
+      "Video streaming"
+    ],
+    "hiringFor": [
+      "Software engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 2,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Started as a YouTube channel; strong engineering on live video and learning at scale.",
+    "sources": [
+      "https://unacademy.com/about",
+      "https://en.wikipedia.org/wiki/Unacademy"
+    ],
+    "founders": [
+      {
+        "name": "Gaurav Munjal",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [
+          "Flatchat"
+        ],
+        "bio": "Started Unacademy as a YouTube channel in 2010."
+      },
+      {
+        "name": "Roman Saini",
+        "role": "Co-founder",
+        "education": [
+          "AIIMS Delhi"
+        ],
+        "companies": [],
+        "bio": "Doctor and former IAS officer who left to teach at scale."
+      },
+      {
+        "name": "Hemesh Singh",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading Unacademy's technology."
+      }
+    ]
+  },
+  {
+    "id": "krutrim",
+    "name": "Krutrim",
+    "domain": "olakrutrim.com",
+    "oneLiner": "India-built AI stack: Indic LLMs, AI cloud and chips, from the Ola group.",
+    "sectors": [
+      "AI",
+      "LLMs",
+      "Cloud"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2023,
+    "teamSize": "250-500",
+    "stack": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "Kubernetes",
+      "Cloud"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Backend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 5,
+      "access": 2
+    },
+    "why": "Sovereign AI ambitions at full-stack depth, from GPUs to apps.",
+    "sources": [
+      "https://www.olakrutrim.com/",
+      "https://en.wikipedia.org/wiki/Krutrim"
+    ],
+    "founders": [
+      {
+        "name": "Bhavish Aggarwal",
+        "role": "Founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Microsoft Research",
+          "Ola"
+        ],
+        "bio": "Founder of Ola and Ola Electric; earlier a researcher at Microsoft Research India."
+      }
+    ],
+    "altDomains": [
+      "olacabs.com"
+    ]
+  },
+  {
+    "id": "dukaan",
+    "name": "Dukaan",
+    "domain": "mydukaan.io",
+    "oneLiner": "DIY e-commerce store builder for D2C brands and small businesses, with AI support agents.",
+    "sectors": [
+      "E-commerce",
+      "SaaS",
+      "AI"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2020,
+    "teamSize": "25-50",
+    "stack": [
+      "Python",
+      "React",
+      "Node.js",
+      "LLMs"
+    ],
+    "hiringFor": [
+      "Full-stack engineer"
+    ],
+    "curation": {
+      "engineering": 3,
+      "growth": 3,
+      "learning": 4,
+      "access": 5
+    },
+    "why": "Lean team with a very public founder; ships AI features fast.",
+    "sources": [
+      "https://mydukaan.io/about"
+    ],
+    "founders": [
+      {
+        "name": "Suumit Shah",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": [],
+        "bio": "Built Dukaan's first version in 48 hours during the 2020 lockdown."
+      },
+      {
+        "name": "Subhash Choudhary",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading Dukaan's engineering."
+      }
+    ]
+  },
+  {
+    "id": "juspay",
+    "name": "Juspay",
+    "domain": "juspay.in",
+    "oneLiner": "Payments orchestration and UPI infrastructure behind many of India's biggest apps; open-source Hyperswitch.",
+    "sectors": [
+      "Fintech",
+      "Payments",
+      "Infrastructure",
+      "Open source"
+    ],
+    "stage": "Series D",
+    "city": "Bengaluru",
+    "founded": 2012,
+    "teamSize": "1000+",
+    "stack": [
+      "Haskell",
+      "PureScript",
+      "Rust",
+      "React"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Product engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 3
+    },
+    "why": "Functional programming in production at payments scale; open-source Hyperswitch in Rust.",
+    "sources": [
+      "https://juspay.in/about",
+      "https://github.com/juspay/hyperswitch"
+    ],
+    "founders": [
+      {
+        "name": "Vimal Kumar",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": [],
+        "bio": "Founded Juspay to fix mobile payment success rates in India."
+      },
+      {
+        "name": "Sheetal Lalwani",
+        "role": "Co-founder & COO",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Juspay leading operations."
+      }
+    ]
+  },
+  {
+    "id": "simplismart",
+    "name": "Simplismart",
+    "domain": "simplismart.ai",
+    "oneLiner": "Fast, cost-efficient inference and fine-tuning infrastructure for open-source generative AI models.",
+    "sectors": [
+      "AI",
+      "Infrastructure",
+      "LLMs"
+    ],
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "founded": 2022,
+    "teamSize": "25-50",
+    "stack": [
+      "Python",
+      "CUDA",
+      "Kubernetes",
+      "LLMs",
+      "Go"
+    ],
+    "hiringFor": [
+      "ML engineer",
+      "Backend engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "Makes open-source models like Llama fast in production; small, deep-tech AI infra team.",
+    "sources": [
+      "https://www.simplismart.ai/"
+    ],
+    "founders": [
+      {
+        "name": "Amritanshu Jain",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [
+          "Oracle"
+        ],
+        "bio": "Worked on Oracle Cloud Infrastructure before co-founding Simplismart."
+      },
+      {
+        "name": "Devansh Ghatak",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [
+          "Google"
+        ],
+        "bio": "Worked on Google Search before co-founding Simplismart."
+      }
+    ]
+  },
+  {
+    "id": "sprinto",
+    "name": "Sprinto",
+    "domain": "sprinto.com",
+    "oneLiner": "Compliance automation (SOC 2, ISO 27001, GDPR) for cloud companies.",
+    "sectors": [
+      "SaaS",
+      "Security",
+      "B2B"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2020,
+    "teamSize": "250-500",
+    "stack": [
+      "Node.js",
+      "React",
+      "TypeScript",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Full-stack engineer",
+      "Frontend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Second-time founders building global B2B SaaS on a Node/React stack.",
+    "sources": [
+      "https://sprinto.com/about-us/"
+    ],
+    "founders": [
+      {
+        "name": "Girish Redekar",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [
+          "RecruiterBox"
+        ],
+        "bio": "Previously co-founded RecruiterBox, an applicant tracking SaaS."
+      },
+      {
+        "name": "Raghuram Gururajan",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [
+          "RecruiterBox"
+        ],
+        "bio": "Previously co-founded RecruiterBox with Girish."
+      }
+    ]
+  },
+  {
+    "id": "clevertap",
+    "name": "CleverTap",
+    "domain": "clevertap.com",
+    "oneLiner": "All-in-one customer engagement and retention platform for consumer apps.",
+    "sectors": [
+      "SaaS",
+      "Martech",
+      "B2B"
+    ],
+    "stage": "Series D",
+    "city": "Mumbai",
+    "founded": 2013,
+    "teamSize": "500-1000",
+    "stack": [
+      "Java",
+      "React",
+      "Kafka",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Real-time data processing at billions of events; global SaaS from Mumbai.",
+    "sources": [
+      "https://clevertap.com/about-us/",
+      "https://en.wikipedia.org/wiki/CleverTap"
+    ],
+    "founders": [
+      {
+        "name": "Sunil Thomas",
+        "role": "Co-founder & Executive Chairman",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of CleverTap."
+      },
+      {
+        "name": "Anand Jain",
+        "role": "Co-founder & CPO",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of CleverTap, leading product."
+      },
+      {
+        "name": "Suresh Kondamudi",
+        "role": "Co-founder & CTO",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of CleverTap, leading technology."
+      }
+    ]
+  },
+  {
+    "id": "hevo",
+    "name": "Hevo Data",
+    "domain": "hevodata.com",
+    "oneLiner": "No-code data pipelines that move data from 150+ sources into warehouses in real time.",
+    "sectors": [
+      "Data",
+      "SaaS",
+      "B2B"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2017,
+    "teamSize": "100-250",
+    "stack": [
+      "Java",
+      "Python",
+      "React",
+      "Kafka"
+    ],
+    "hiringFor": [
+      "Software engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Data-infra SaaS selling globally; mid-sized team with real distributed-systems work.",
+    "sources": [
+      "https://hevodata.com/about-us/"
+    ],
+    "founders": [
+      {
+        "name": "Manish Jethani",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [
+          "PoshVine"
+        ],
+        "bio": "Second-time founder; earlier co-founded PoshVine."
+      },
+      {
+        "name": "Sourabh Agarwal",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [
+          "PoshVine"
+        ],
+        "bio": "Co-founded PoshVine and then Hevo with Manish."
+      }
+    ]
+  },
+  {
+    "id": "nurix",
+    "name": "Nurix AI",
+    "domain": "nurix.ai",
+    "oneLiner": "Custom enterprise AI agents for voice and chat customer service.",
+    "sectors": [
+      "AI",
+      "AI agents",
+      "Voice AI",
+      "B2B"
+    ],
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "founded": 2024,
+    "teamSize": "25-50",
+    "stack": [
+      "Python",
+      "LLMs",
+      "Speech",
+      "RAG",
+      "TypeScript"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Full-stack engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 4
+    },
+    "why": "New company from a repeat founder (Myntra, cult.fit) building customer-servicing agents.",
+    "sources": [
+      "https://www.nurix.ai/"
+    ],
+    "founders": [
+      {
+        "name": "Mukesh Bansal",
+        "role": "Founder & CEO",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "companies": [
+          "Myntra",
+          "cult.fit",
+          "Flipkart"
+        ],
+        "bio": "Founded Myntra and co-founded cult.fit before starting Nurix AI."
+      }
+    ]
+  },
+  {
+    "id": "gnani",
+    "name": "Gnani.ai",
+    "domain": "gnani.ai",
+    "oneLiner": "Voice-first generative AI for customer service in 40+ languages, including Indic speech models.",
+    "sectors": [
+      "AI",
+      "Voice AI",
+      "Indic languages",
+      "B2B"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2016,
+    "teamSize": "100-250",
+    "stack": [
+      "Python",
+      "Speech",
+      "LLMs",
+      "Kubernetes"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Backend engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 5,
+      "access": 4
+    },
+    "why": "Selected under the IndiaAI Mission to build voice foundation models; multilingual voice is its core.",
+    "sources": [
+      "https://www.gnani.ai/about-us"
+    ],
+    "founders": [
+      {
+        "name": "Ganesh Gopalan",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Gnani.ai to build speech AI for Indian languages."
+      },
+      {
+        "name": "Ananth Nagaraj",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading Gnani.ai's speech technology."
+      }
+    ]
+  },
+  {
+    "id": "smallest",
+    "name": "Smallest.ai",
+    "domain": "smallest.ai",
+    "oneLiner": "Ultra-low-latency text-to-speech models and voice agents.",
+    "sectors": [
+      "AI",
+      "Voice AI",
+      "LLMs"
+    ],
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "founded": 2023,
+    "teamSize": "10-25",
+    "stack": [
+      "Python",
+      "PyTorch",
+      "Speech",
+      "TypeScript"
+    ],
+    "hiringFor": [
+      "AI engineer",
+      "Full-stack engineer"
+    ],
+    "curation": {
+      "engineering": 5,
+      "growth": 4,
+      "learning": 5,
+      "access": 5
+    },
+    "why": "Tiny research-heavy team building its own speech models; founders are directly reachable.",
+    "sources": [
+      "https://smallest.ai/"
+    ],
+    "founders": [
+      {
+        "name": "Sudarshan Kamath",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Smallest.ai to build fast, small voice models."
+      },
+      {
+        "name": "Akshat Mandloi",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading model research at Smallest.ai."
+      }
+    ]
+  },
+  {
+    "id": "pocketfm",
+    "name": "Pocket FM",
+    "domain": "pocketfm.com",
+    "oneLiner": "Audio series platform with serialised stories, popular in India and the US; uses AI for content.",
+    "sectors": [
+      "Consumer",
+      "Media",
+      "AI"
+    ],
+    "stage": "Series D",
+    "city": "Bengaluru",
+    "founded": 2018,
+    "teamSize": "500-1000",
+    "stack": [
+      "Go",
+      "Python",
+      "React",
+      "Kotlin",
+      "LLMs"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "ML engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 3
+    },
+    "why": "Consumer media company using generative AI across writing and voice; growing revenue abroad.",
+    "sources": [
+      "https://pocketfm.com/about-us",
+      "https://en.wikipedia.org/wiki/Pocket_FM"
+    ],
+    "founders": [
+      {
+        "name": "Rohan Nayak",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Pocket FM."
+      },
+      {
+        "name": "Nishanth KS",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Pocket FM."
+      },
+      {
+        "name": "Prateek Dixit",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder leading Pocket FM's technology."
+      }
+    ]
+  },
+  {
+    "id": "jar",
+    "name": "Jar",
+    "domain": "myjar.app",
+    "oneLiner": "Daily savings app that rounds up spends into digital gold for first-time savers.",
+    "sectors": [
+      "Fintech",
+      "Consumer"
+    ],
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "founded": 2021,
+    "teamSize": "250-500",
+    "stack": [
+      "Kotlin",
+      "Node.js",
+      "React",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer",
+      "Android engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 4,
+      "learning": 4,
+      "access": 4
+    },
+    "why": "Fast-growing consumer fintech for Bharat with a young, product-heavy team.",
+    "sources": [
+      "https://www.myjar.app/about-us"
+    ],
+    "founders": [
+      {
+        "name": "Nishchay AG",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founded Jar to help Indians build a daily saving habit."
+      },
+      {
+        "name": "Misbah Ashraf",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [
+          "Marsplay"
+        ],
+        "bio": "Previously founded Marsplay before co-founding Jar."
+      }
+    ]
+  },
+  {
+    "id": "chargebee",
+    "name": "Chargebee",
+    "domain": "chargebee.com",
+    "oneLiner": "Subscription billing and revenue management for SaaS and subscription businesses.",
+    "sectors": [
+      "SaaS",
+      "Fintech",
+      "B2B"
+    ],
+    "stage": "Series H",
+    "city": "Chennai",
+    "founded": 2011,
+    "teamSize": "1000+",
+    "stack": [
+      "Java",
+      "React",
+      "AWS"
+    ],
+    "hiringFor": [
+      "Software engineer"
+    ],
+    "curation": {
+      "engineering": 4,
+      "growth": 3,
+      "learning": 4,
+      "access": 2
+    },
+    "why": "Chennai SaaS success story selling to global customers; mature engineering practices.",
+    "sources": [
+      "https://www.chargebee.com/company/",
+      "https://en.wikipedia.org/wiki/Chargebee"
+    ],
+    "founders": [
+      {
+        "name": "Krish Subramanian",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder and CEO of Chargebee."
+      },
+      {
+        "name": "Rajaraman Santhanam",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Chargebee."
+      },
+      {
+        "name": "Thiyagarajan T",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Chargebee."
+      },
+      {
+        "name": "Saravanan KP",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "bio": "Co-founder of Chargebee."
+      }
+    ]
+  }
+]
